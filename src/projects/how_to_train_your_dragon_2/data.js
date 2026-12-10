@@ -1,5 +1,5 @@
 export default {
-    "upcoming": "2027-06-11",
+    // "upcoming": "2027-06-11",
     "type": "Feature Film",
     "title": "How to Train Your Dragon 2",
     "role": "3D Animator",
@@ -18,7 +18,7 @@ export default {
         }
     ],
     "poster": "/projects/project_how_to_train_your_dragon_2.jpg",
-    "trailerLink": null,
+    "trailerLink": "https://www.youtube.com/watch?v=M34P44nuRRc",
     "imdbLink": "https://www.imdb.com/title/tt36416299/",
     "timeline": {
         "start": "2026-07",
