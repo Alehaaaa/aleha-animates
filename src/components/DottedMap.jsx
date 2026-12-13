@@ -2,9 +2,10 @@ import React, { useEffect, useState, useRef } from 'react';
 import * as d3Geo from 'd3-geo';
 import * as topojson from 'topojson-client';
 import { projects } from '../lib/utils';
+import { toPublicUrl } from '../lib/publicUrl';
 
 // --- Configuration ---
-const WORLD_DATA_URL = '/countries-110m.json';
+const WORLD_DATA_URL = toPublicUrl('/countries-110m.json');
 
 const MAP_CONFIG = {
     dotDensity: 18, // Target pixel distance between dots

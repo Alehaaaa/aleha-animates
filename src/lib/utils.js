@@ -1,4 +1,7 @@
 import { projects as sourceProjects } from '../projects'
+import { toPublicUrl } from './publicUrl'
+
+export { toPublicUrl } from './publicUrl'
 
 // Master toggle to compress projects with future end dates into "Currently" (disabled for now)
 export const COMPRESS_FUTURE_DATES = false
@@ -11,12 +14,6 @@ const slugify = (value, fallback) => {
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '')
   return base || fallback || 'project'
-}
-
-export const toPublicUrl = (p) => {
-  if (!p) return ''
-  if (/^https?:\/\//i.test(p)) return p
-  return p.replace(/^public\//, '/').replace(/^\/?/, '/')
 }
 
 // Returns true if the project should currently be shown as censored/upcoming.
@@ -95,7 +92,7 @@ export const projects = sourceProjects
     return {
       ...p,
       title: upcoming ? 'Upcoming Project' : p.title,
-      image: upcoming ? '/projects/project_upcoming.jpg' : toPublicUrl(p.poster),
+      image: toPublicUrl(upcoming ? '/projects/project_upcoming.jpg' : p.poster),
       type: p.type,
       role: p.role,
       companyUrl: mainCompany.url,

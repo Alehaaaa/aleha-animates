@@ -2,6 +2,7 @@ import { useLightbox, videoSlide } from '@/lib/lightbox'
 import Reveal from './Reveal'
 import { PROFILE, PRIVATE_REEL } from '../data/profile'
 import { FileText, Play } from 'lucide-react'
+import { toPublicUrl } from '../lib/publicUrl'
 
 const LinkedinFilledIcon = ({ className }) => (
   <svg
@@ -81,7 +82,7 @@ export default function About() {
             <Reveal delay={250} className="mt-12 w-full lg:mt-0 lg:w-80 lg:flex-shrink-0">
               <div className="grid grid-cols-1 md:grid-cols-2 lg:flex lg:flex-col gap-4 lg:gap-5">
                 <a
-                  href={PROFILE.links.cv}
+                  href={toPublicUrl(PROFILE.links.cv)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={buttonClass}

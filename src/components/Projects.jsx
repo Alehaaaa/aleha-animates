@@ -85,7 +85,7 @@ export default function Projects() {
                     onClick={() => openPoster(i)}
                   >
                     <img
-                      src={p.image || "/placeholder.svg"}
+                      src={p.image || `${import.meta.env.BASE_URL}placeholder.svg`}
                       alt={p.title}
                       className="w-full h-full object-cover pointer-events-none select-none"
                     />

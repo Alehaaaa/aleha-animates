@@ -1,3 +1,5 @@
+import { toPublicUrl } from '../../lib/publicUrl'
+
 const isSafeUrl = (value) => {
   if (!value || /[\u0000-\u001F\u007F\s]/.test(value)) return false
 
@@ -29,7 +31,7 @@ function MediaQuote({ image, alt, quote, cite }) {
     <div className="my-12 max-w-2xl mx-auto px-4 grid grid-cols-1 md:grid-cols-[auto_1fr] gap-8 md:gap-12 items-center">
       <div className="flex justify-center md:justify-start">
         <img
-          src={image}
+          src={toPublicUrl(image)}
           alt={alt || ''}
           className="w-full max-w-[400px] h-auto block select-none"
           loading="lazy"
