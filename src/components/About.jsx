@@ -1,7 +1,7 @@
 import { useLightbox, videoSlide } from '@/lib/lightbox'
 import Reveal from './Reveal'
 import { PROFILE, PRIVATE_REEL } from '../data/profile'
-import { FileText, Play } from 'lucide-react'
+import { FileText, Mail, Play } from 'lucide-react'
 import { toPublicUrl } from '../lib/publicUrl'
 
 const LinkedinFilledIcon = ({ className }) => (
@@ -115,6 +115,22 @@ export default function About() {
                     </>
                   ) : (
                     <span>LinkedIn</span>
+                  )}
+                </a>
+                <a
+                  href={`mailto:${PROFILE.links.email}`}
+                  className={buttonClass}
+                >
+                  {SHOW_ICONS ? (
+                    <>
+                      <div className="w-14 lg:w-16 flex justify-center items-center flex-shrink-0">
+                        <Mail className="w-5 h-5 lg:w-6 lg:h-6" />
+                      </div>
+                      <span className="flex-1 text-center">Email</span>
+                      <div className="w-14 lg:w-16 flex-shrink-0" aria-hidden="true" />
+                    </>
+                  ) : (
+                    <span>Email</span>
                   )}
                 </a>
                 <a

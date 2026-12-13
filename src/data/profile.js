@@ -11,7 +11,7 @@ export const PROFILE = {
         linkedin: 'https://www.linkedin.com/in/alejandro-martin-407527215',
         imdb: 'https://www.imdb.com/name/nm16673060/',
         instagram: 'https://www.instagram.com/alejandro_anim/',
-        email: 'alehamartinva@gmail.com',
+        email: 'contact@aleha-animates.com',
         phone: '+34 671 21 39 38'
     }
 }
