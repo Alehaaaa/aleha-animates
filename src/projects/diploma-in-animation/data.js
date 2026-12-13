@@ -12,8 +12,8 @@ export default {
     "poster": "/studies/en/diploma_ecib.jpg",
     "trailerLink": "https://vimeo.com/875108181",
     "timeline": {
-        "start": "2021-10",
-        "end": "2022-06"
+        "start": "2019-10",
+        "end": "2021-06"
     },
     "tags": [
         "studies"

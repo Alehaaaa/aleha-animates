@@ -2,9 +2,9 @@ export const PROFILE = {
     name: 'Alejandro Martín',
     role: '3D Animator',
     bio: [
-        "I'm Alejandro, a character 3D animator from Barcelona. I love challenges, developing a shot and embodying characters to make a performance feel real and alive.",
-        "I've animated for Passion Pictures on a Fall Guys Demo, and Framestore London on the upcoming feature film \"The Sheep Detectives\". And before that, I spent two years at the studio Lumatic VFX animating on Die Schule der magischen Tiere 3 and 4. In all these experiences I've built pipeline tools that speed up the workflow of the animation team.",
-        "I hit deadlines, keep quality high, support my colleagues, and always bring joy to every shot."
+        "I'm Alejandro, a character animator from Barcelona. I love the challenge of making a performance feel real, whether it's a talking sheep or a kid doing parkour through a magic school.",
+        "For the last year and a half I've been animating with Panot Studio for Framestore: The Sheep Detectives, Narnia: The Magician's Nephew, and now How to Train Your Dragon 2. Before that I spent two years at Lumatic in Berlin on Die Schule der magischen Tiere 3 and 4, plus a Fall Guys demo at Passion Pictures.",
+        "I care about the team as much as the shot. I build tools so everyone animates faster, I hit deadlines, and I always bring joy to every shot. Available from July 2027 and ready to relocate."
     ],
     links: {
         cv: '/cv/CV_Alejandro_Martin_2026.pdf',
