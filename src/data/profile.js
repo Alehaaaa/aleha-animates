@@ -4,7 +4,7 @@ export const PROFILE = {
     bio: [
         "I'm Alejandro, a 3D character animator from Barcelona. I love challenges, developing a shot and embodying characters to make a performance feel real and alive.",
         "I'm currently animating on How to Train Your Dragon 2 for Framestore, through Panot Studio. Before that I worked on Greta Gerwig's \"Narnia: The Magician's Nephew\" and \"The Sheep Detectives\", bringing realistic animals and creatures to life. I've also animated a Fall Guys demo for Passion Pictures, and spent two years at Lumatic VFX in Berlin on Die Schule der magischen Tiere 3 and 4.",
-        "On every production I've built pipeline tools in Python that speed up the animation team's workflow. I hit deadlines, keep quality high, support my colleagues, and always bring joy to every shot. I work in English, Spanish and Catalan."
+        "On every production I've built pipeline tools in Python that speed up the animation team's workflow. I hit deadlines, keep quality high, support my colleagues, and always bring joy to every shot. I work in English, Spanish and Catalan, I'm open to relocating, and I'm available for new projects from July 2027."
     ],
     links: {
         cv: '/cv/CV_Alejandro_Martin_2026.pdf',
