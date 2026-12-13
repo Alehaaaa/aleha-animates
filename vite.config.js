@@ -140,7 +140,9 @@ export default defineConfig({
     react(),
     noscriptPlugin()
   ],
-  base: '/', // User page typically served at root
+  // Relative asset URLs work both on the custom domain and on GitHub's
+  // repository preview URL (/aleha-animates/).
+  base: './',
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
